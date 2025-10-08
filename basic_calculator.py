@@ -8,19 +8,19 @@ def main():
 
         if operation == "+":
             result = num1 + num2
-            print(f"{num1} + {num2} = {result}")
+            print(f"{num1:.2f} + {num2:.2f} = {result:.2f}")
         elif operation == "-":
             result = num1 - num2
-            print(f"{num1} - {num2} = {result}")
+            print(f"{num1:.2f} - {num2:.2f} = {result:.2f}")
         elif operation == "*":
             result = num1 * num2
-            print(f"{num1} * {num2} = {result}")
+            print(f"{num1:.2f} * {num2:.2f} = {result:.2f}")
         elif operation == "/":
             if num2 == 0:
                 print("Error: Division by zero is not allowed.")
             else:
                 result = num1 / num2
-                print(f"{num1} / {num2} = {result}")
+                print(f"{num1:.2f} / {num2:.2f} = {result:.2f}")
         else:
             print("Invalid operation. Please use +, -, *, or /.")
 
